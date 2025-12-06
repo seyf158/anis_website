@@ -1,0 +1,84 @@
+/* ================== styles.css ================== */
+
+
+.project {
+background: #1a1f3d;
+padding: 1.3rem;
+border-radius: 16px;
+border: 1px solid #3949ab;
+transition: 0.25s ease;
+box-shadow: 0 5px 12px #00000050;
+}
+
+
+.project:hover {
+transform: translateY(-7px);
+box-shadow: 0 8px 16px #00000080;
+border-color: #90caf9;
+}
+
+
+.project h3 {
+margin-bottom: 0.5rem;
+color: #90caf9;
+}
+
+
+.project p {
+opacity: 0.85;
+margin-bottom: 10px;
+}
+
+
+/* ===== زر راقي ===== */
+.btn,
+.green-btn {
+display: inline-block;
+padding: 12px 20px;
+background-color: #2962ff;
+color: white;
+text-decoration: none;
+border-radius: 12px;
+font-weight: bold;
+font-size: 16px;
+transition: 0.25s ease;
+}
+
+
+.btn:hover,
+.green-btn:hover {
+background-color: #448aff;
+transform: scale(1.08);
+}
+
+
+/* ========== اتصل بي ========== */
+.call-me {
+display: inline-block;
+padding: 7px 10px;
+background-color: #283593;
+color: white;
+text-decoration: none;
+border-radius: 10px;
+font-weight: bold;
+transition: 0.25s ease;
+}
+
+
+.call-me:hover {
+background-color: #5c6bc0;
+transform: scale(1.08);
+}
+
+
+/* ========== الفوتر ========== */
+.site-footer {
+text-align: center;
+padding: 1.5rem 0;
+margin-top: 3rem;
+background: #0d0f3d;
+color: #90caf9;
+border-top-left-radius: 22px;
+border-top-right-radius: 22px;
+box-shadow: 0 -4px 12px #00000050;
+}
